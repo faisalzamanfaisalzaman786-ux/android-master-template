@@ -7,7 +7,7 @@
 ,
   { "name": "share_plus", "latest_version": "13.3.1" }
 ,
-  { "name": "path_provider", "latest_version": "2.1.6" }
+  { "name": "path_provider", "latest_version": "2.1.7" }
 ,
   { "name": "image", "latest_version": "4.13.1" }
 ,
