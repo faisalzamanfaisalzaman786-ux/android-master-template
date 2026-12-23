@@ -9,7 +9,7 @@
 ,
   { "name": "path_provider", "latest_version": "2.1.7" }
 ,
-  { "name": "image", "latest_version": "4.13.1" }
+  { "name": "image", "latest_version": "4.14.0" }
 ,
   { "name": "flutter_local_notifications", "latest_version": "23.2.0" }
 ,
